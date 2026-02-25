@@ -1,0 +1,27 @@
+# JewelSEO Python Dependencies
+# Required for jewelseo-visual (screenshot capture and analysis)
+
+# Core — required for screenshot capture
+playwright>=1.41.0
+
+# Optional — required for advanced visual analysis (color extraction, CLS detection)
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# ─── Installation ──────────────────────────────────────────────────────────────
+#
+# Step 1: Install Python packages
+#   pip install -r requirements.txt
+#
+# Step 2: Install Playwright browser (Chromium)
+#   playwright install chromium
+#
+# Step 3: Verify installation
+#   python scripts/capture_screenshots.py --check
+#   python scripts/analyze_visual.py --check deps
+#
+# Notes:
+# - Playwright + Chromium is required for /jewelseo visual (screenshot capture)
+# - Pillow + NumPy are optional — enable color analysis and CLS detection
+# - If not installed, jewelseo-visual runs without these checks and notes the gap
+# - All other JewelSEO sub-skills work without any Python dependencies
